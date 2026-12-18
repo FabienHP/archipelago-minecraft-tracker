@@ -3,7 +3,7 @@
   "seed_name": "gametest",
   "player_name": "Tester",
   "player_id": 1,
-  "client_version": 11,
+  "client_version": 12,
   "structures": {
     "Overworld Structure 1": "Village",
     "Overworld Structure 2": "Nether Fortress",
